@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08140f">
+  <title>Christmas Tree v17.6 · 圣诞快乐</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100svh; display: grid; place-items: center; padding: 24px; color: #e4f5e9; background: radial-gradient(ellipse at 50% 35%, #173d29, #08140f 68%); font-family: system-ui, sans-serif; }
+    main { width: min(100%, 580px); text-align: center; }
+    .eyebrow { color: #96b9a3; font-size: 11px; letter-spacing: .26em; }
+    h1 { font-size: clamp(28px, 6vw, 44px); font-weight: 500; letter-spacing: -.04em; margin: 20px 0 10px; }
+    .intro { color: #96b9a3; font-size: 14px; }
+    .terminal { margin: 32px 0 26px; overflow: hidden; background: #06100bd9; border: 1px solid #314d3b; border-radius: 16px; box-shadow: 0 24px 70px #0005; }
+    .bar { display: flex; align-items: center; gap: 7px; padding: 15px 18px; border-bottom: 1px solid #22372a; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: #df766c; }
+    .dot:nth-child(2) { background: #e4bd67; }
+    .dot:nth-child(3) { background: #6abd88; }
+    .filename { margin-left: 10px; color: #87a391; font: 11px monospace; }
+    pre { margin: 0; padding: 38px 10px; color: #4ee98b; font: 600 clamp(25px, 6vw, 38px)/1.25 Consolas, 'Courier New', monospace; text-shadow: 0 0 18px #42e67f66; }
+    .star { color: #ffdb79; text-shadow: 0 0 24px #ffd87099; animation: glow 2.4s ease-in-out infinite alternate; }
+    .trunk { color: #b99a73; }
+    footer { font-size: 12px; color: #8eab99; line-height: 1.9; }
+    @keyframes glow { to { text-shadow: 0 0 32px #ffda70; opacity: .65; } }
+    @media (prefers-reduced-motion: reduce) { .star { animation: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">A LITTLE LIGHT FOR YOUR CHRISTMAS</p>
+    <h1>Merry Christmas</h1>
+    <p class="intro">愿这个冬天，有温暖，也有闪闪发光的小事。</p>
+    <section class="terminal" aria-label="绿色字符圣诞树，顶部有一颗金色星星">
+      <div class="bar" aria-hidden="true"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span class="filename">christmas-tree-v17.6</span></div>
+      <pre aria-hidden="true"><span class="star">    ★    </span>
+   ***   
+  *****  
+ ******* 
+*********
+<span class="trunk">    ||   </span></pre>
+    </section>
+    <footer>圣诞快乐 · 平安喜乐<br>Made of stars, shared with love.</footer>
+  </main>
+</body>
+</html>
